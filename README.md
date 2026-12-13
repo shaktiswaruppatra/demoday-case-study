@@ -52,6 +52,8 @@ Next.js 16 (TypeScript) · Supabase (Postgres, auth, row-level security) · Mux 
 
 ## About me
 
-<!-- Owner: 1–2 sentences about you + where to reach you (LinkedIn / X). -->
+**Shakti Swarup Patra**: quality engineer turned product builder. 15 years making software reliable; now I ship whole products with AI and prove them with tests.
 
-Questions about the product: hello@demoday.solutions
+- LinkedIn: [linkedin.com/in/shakti-swarup-patra](https://www.linkedin.com/in/shakti-swarup-patra)
+- X: [@ShaktiSPatra](https://x.com/ShaktiSPatra)
+- Email: hello@demoday.solutions
